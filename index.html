@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="uz" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SOLAR KINO — Zamonaviy Kino Studiya Promo Sahifasi</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Unbounded:wght@600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Orqa fon yorug'lik effektlari -->
+  <div class="bg-glow bg-glow-top" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow-bottom" aria-hidden="true"></div>
+  <div class="film-grid" aria-hidden="true"></div>
+
+  <!-- Yuqori navigatsiya -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#bosh-sahifa" class="brand" aria-label="Solar Kino Bosh sahifa">
+        <span class="brand-icon" aria-hidden="true">
+          <svg viewBox="0 0 32 32" fill="none">
+            <rect x="2" y="5" width="28" height="22" rx="5" stroke="currentColor" stroke-width="2.2" />
+            <circle cx="16" cy="16" r="5" stroke="currentColor" stroke-width="2.2" />
+            <circle cx="16" cy="16" r="1.8" fill="currentColor" />
+            <path d="M7 9.5H9M7 22.5H9M23 9.5H25M23 22.5H25" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" />
+          </svg>
+        </span>
+        <span class="brand-text">SOLAR <span>KINO</span></span>
+      </a>
+
+      <nav class="nav-links" aria-label="Asosiy menyu">
+        <a href="#bosh-sahifa">Bosh sahifa</a>
+        <a href="#kartalar">Ma'lumotlar</a>
+        <a href="#kino-bolimlari">Kino bo'limlari</a>
+        <a href="#qoidalar">Qoidalar</a>
+        <a href="#yozilish">Kinoga yozilish</a>
+      </nav>
+
+      <div class="header-actions">
+        <button
+          type="button"
+          id="theme-toggle"
+          class="theme-toggle"
+          aria-label="Yorug' yoki qorong'i rejimni almashtirish"
+          aria-pressed="true"
+        >
+          <span class="theme-icon theme-icon-sun" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none">
+              <circle cx="12" cy="12" r="4.5" stroke="currentColor" stroke-width="2" />
+              <path
+                d="M12 2.5V5M12 19V21.5M4.93 4.93L6.7 6.7M17.3 17.3L19.07 19.07M2.5 12H5M19 12H21.5M4.93 19.07L6.7 17.3M17.3 6.7L19.07 4.93"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+              />
+            </svg>
+          </span>
+          <span class="theme-icon theme-icon-moon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none">
+              <path
+                d="M20.354 15.354A9 9 0 0 1 8.646 3.646 9.003 9.003 0 0 0 12 21a9.003 9.003 0 0 0 8.354-5.646Z"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+          </span>
+          <span class="theme-label" id="theme-label">Yorug'</span>
+        </button>
+
+        <a href="#kartalar" class="header-badge">
+          <span class="pulse-dot" aria-hidden="true"></span>
+          Premiera 2026
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main id="bosh-sahifa">
+    <!-- Hero qismi: Katta sarlavha va "Kino bo'limlari" tugmasi -->
+    <section class="hero">
+      <div class="hero-particles" id="hero-particles" aria-hidden="true"></div>
+      <div class="container hero-layout">
+        <div class="hero-content">
+          <div class="eyebrow">
+            <span class="eyebrow-line" aria-hidden="true"></span>
+            ZAMONAVIY KINO STUDIYA
+          </div>
+
+          <h1 class="hero-title">
+            Katta ekran uchun
+            <span class="text-accent">yangi kino</span>
+            afsonasi.
+          </h1>
+
+          <p class="hero-subtitle">
+            Eng so'nggi 4K tasvir texnologiyasi, Dolby Atmos ovoz tizimi va
+            unutilmas mualliflik filmlari yaratiladigan ijodiy makon.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#kino-bolimlari" class="btn-primary">
+              <span>Kino bo'limlari</span>
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path
+                  d="M5 12H19M19 12L13 6M19 12L13 18"
+                  stroke="currentColor"
+                  stroke-width="2.2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+            </a>
+
+            <div class="hero-meta">
+              <strong>4K HDR</strong>
+              <span>IMAX &amp; Dolby Atmos formatida</span>
+            </div>
+          </div>
+
+          <!-- Tadbir boshlanishigacha qolgan vaqt taymeri -->
+          <div class="countdown-box" aria-live="polite">
+            <div class="countdown-header">
+              <span class="pulse-dot" aria-hidden="true"></span>
+              <span id="countdown-label">10-dekabr kino kuni boshlanishigacha:</span>
+            </div>
+            <div class="countdown-grid">
+              <div class="countdown-card" data-unit="days">
+                <strong class="countdown-value" id="cd-days">00</strong>
+                <span class="countdown-unit">Kun</span>
+              </div>
+              <div class="countdown-card" data-unit="hours">
+                <strong class="countdown-value" id="cd-hours">00</strong>
+                <span class="countdown-unit">Soat</span>
+              </div>
+              <div class="countdown-card" data-unit="minutes">
+                <strong class="countdown-value" id="cd-minutes">00</strong>
+                <span class="countdown-unit">Daqiqa</span>
+              </div>
+              <div class="countdown-card countdown-card-seconds" data-unit="seconds">
+                <strong class="countdown-value" id="cd-seconds">00</strong>
+                <span class="countdown-unit">Soniya</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Zamonaviy vizual dekor (kino obyektiv kompozitsiyasi) -->
+        <div class="hero-visual" aria-hidden="true">
+          <div class="lens-card">
+            <div class="lens-ring lens-ring-outer"></div>
+            <div class="lens-ring lens-ring-mid"></div>
+            <div class="lens-core">
+              <svg viewBox="0 0 48 48" fill="none">
+                <path d="M18 14L35 24L18 34V14Z" fill="currentColor" />
+              </svg>
+            </div>
+            <div class="lens-caption">
+              <span>STUDIYA REJIMI</span>
+              <strong>REC • 24 FPS</strong>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3 ta asosiy karta: Vaqt, Premiera kino, Havola -->
+    <section id="kartalar" class="cards-section" aria-label="Asosiy ma'lumotlar">
+      <div class="container">
+        <div class="cards-grid">
+          <!-- 1-Karta: Vaqt -->
+          <article class="promo-card">
+            <div class="card-top">
+              <span class="card-tag">01 • VAQT</span>
+              <span class="card-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="2" />
+                  <path d="M12 7V12L15.5 14" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+                </svg>
+              </span>
+            </div>
+
+            <h2 class="card-title">Vaqt</h2>
+            <p class="card-desc">
+              Har kuni studiya namoyishlari va kechki maxsus seanslar uchun qulay jadval.
+            </p>
+
+            <ul class="time-list">
+              <li>
+                <span>Kunduzgi seans</span>
+                <strong>14:00</strong>
+              </li>
+              <li>
+                <span>Kechki asosiy seans</span>
+                <strong>19:30</strong>
+              </li>
+              <li>
+                <span>Tungi premyera</span>
+                <strong>22:15</strong>
+              </li>
+            </ul>
+          </article>
+
+          <!-- 2-Karta: Premiera kino -->
+          <article class="promo-card promo-card-featured">
+            <div class="card-top">
+              <span class="card-tag">02 • PREMIERA KINO</span>
+              <span class="card-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <path
+                    d="M4 7C4 5.89543 4.89543 5 6 5H18C19.1046 5 20 5.89543 20 7V17C20 18.1046 19.1046 19 18 19H6C4.89543 19 4 18.1046 4 17V7Z"
+                    stroke="currentColor"
+                    stroke-width="2"
+                  />
+                  <path d="M10 9.5L15 12L10 14.5V9.5Z" fill="currentColor" />
+                </svg>
+              </span>
+            </div>
+
+            <div class="premiere-badge">YANGI FILM • 2026</div>
+            <h2 class="card-title">Premiera kino</h2>
+            <h3 class="movie-name">«Quyosh Ufqida»</h3>
+            <p class="card-desc">
+              Vaqt va xotira chegarasini kesib o'tgan ilmiy-fantastik drama.
+              Rejissyor: Sardor Alimov.
+            </p>
+
+            <div class="movie-specs">
+              <span>138 daqiqa</span>
+              <span>Drama / Fantastika</span>
+              <span>12+</span>
+            </div>
+          </article>
+
+          <!-- 3-Karta: Havola -->
+          <article class="promo-card">
+            <div class="card-top">
+              <span class="card-tag">03 • HAVOLA</span>
+              <span class="card-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <path
+                    d="M10 14L14 10M15 7H17C19.2091 7 21 8.79086 21 11C21 13.2091 19.2091 15 17 15H15M9 17H7C4.79086 17 3 15.2091 3 13C3 10.7909 4.79086 9 7 9H9"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                  />
+                </svg>
+              </span>
+            </div>
+
+            <h2 class="card-title">Havola</h2>
+            <p class="card-desc">
+              Rasmiy treyler, chipta buyurtmasi va studiyamizning ijtimoiy tarmoqlariga tezkor o'tish.
+            </p>
+
+            <div class="link-list">
+              <a href="#kino-bolimlari" class="card-link-item">
+                <span>Rasmiy treylerni ko'rish</span>
+                <span aria-hidden="true">↗</span>
+              </a>
+              <a href="https://t.me" target="_blank" rel="noopener noreferrer" class="card-link-item">
+                <span>Telegram: @solarkino_uz</span>
+                <span aria-hidden="true">↗</span>
+              </a>
+              <a href="https://youtube.com" target="_blank" rel="noopener noreferrer" class="card-link-item">
+                <span>YouTube: Solar Kino Studio</span>
+                <span aria-hidden="true">↗</span>
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- "Kino bo'limlari" tugmasi olib boradigan bo'lim -->
+    <section id="kino-bolimlari" class="departments-section">
+      <div class="container">
+        <div class="section-heading">
+          <span class="eyebrow-pill">STUDIYA YO'NALISHLARI</span>
+          <h2>Kino bo'limlari</h2>
+          <p>
+            Har bir loyiha g'oyadan tortib katta ekran premyerasigacha to'rt asosiy
+            professional bo'limda tayyorlanadi.
+          </p>
+        </div>
+
+        <div class="departments-grid">
+          <div class="dept-item">
+            <span class="dept-num">01</span>
+            <h3>Badiiy filmlar</h3>
+            <p>To'liq metrajli drama, triller va zamonaviy mualliflik kinolari ishlab chiqarish.</p>
+          </div>
+          <div class="dept-item">
+            <span class="dept-num">02</span>
+            <h3>VFX va Rang koreksiyasi</h3>
+            <p>Kino darajasidagi vizual effektlar, 3D grafika va HDR rang sozlash.</p>
+          </div>
+          <div class="dept-item">
+            <span class="dept-num">03</span>
+            <h3>Ovoz va Saundtrek</h3>
+            <p>Dolby Atmos formatida ovoz yozish, dublyaj va original musiqa yaratish.</p>
+          </div>
+          <div class="dept-item">
+            <span class="dept-num">04</span>
+            <h3>Hujjatli va Qisqa filmlar</h3>
+            <p>Xalqaro kinofestivallar uchun qisqa metrajli va hujjatli loyihalar.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- qoidalar bo'limi: sarlavha va 3 bandli ro'yxat -->
+    <section id="qoidalar" class="rules-section">
+      <div class="container">
+        <div class="section-heading">
+          <span class="eyebrow-pill">TARTIB VA QOIDALAR</span>
+          <h2>Studiya va zal qoidalari</h2>
+          <p>
+            Premiera namoyishlari qulay va yuqori sifatda o'tishi uchun quyidagi uchta asosiy qoidaga amal qiling.
+          </p>
+        </div>
+
+        <ol class="rules-list">
+          <li class="rule-item">
+            <span class="rule-num">01</span>
+            <div class="rule-content">
+              <h3>Seansdan 15 daqiqa oldin keling</h3>
+              <p>Chiptalarni tekshirish va o'z o'rningizga bemalol joylashish uchun namoyish boshlanishidan biroz avval tashrif buyuring.</p>
+            </div>
+          </li>
+          <li class="rule-item">
+            <span class="rule-num">02</span>
+            <div class="rule-content">
+              <h3>Tasvirga va ovozga yozib olmang</h3>
+              <p>Mualliflik huquqini hurmat qilish maqsadida zal ichida kamera yoki telefon orqali filmni yozib olish taqiqlanadi.</p>
+            </div>
+          </li>
+          <li class="rule-item">
+            <span class="rule-num">03</span>
+            <div class="rule-content">
+              <h3>Telefonni ovozsiz rejimga qo'ying</h3>
+              <p>Boshqa tomoshabinlarga xalaqit bermaslik uchun film davomida mobil qurilmalarni ovozsiz holatga o'tkazing.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Kinoga yozilish bo'limi -->
+    <section id="yozilish" class="booking-section">
+      <div class="container booking-layout">
+        <div class="booking-info">
+          <span class="eyebrow-pill">JOY BAND QILISH</span>
+          <h2>Kinoga yozilish</h2>
+          <p>
+            O'zingiz yoqtirgan filmni tanlang, ism-familiyangiz va telefon raqamingizni
+            qoldiring — joyingizni oldindan band qilib qo'yamiz.
+          </p>
+
+          <ul class="booking-highlights">
+            <li>
+              <strong>Tezkor tasdiqlash</strong>
+              <span>Administratorimiz seansdan oldin bog'lanadi</span>
+            </li>
+            <li>
+              <strong>Qulay zallar</strong>
+              <span>4K HDR tasvir va Dolby Atmos ovoz tizimi</span>
+            </li>
+          </ul>
+        </div>
+
+        <form id="booking-form" class="booking-card" novalidate>
+          <div class="form-group">
+            <label for="movie-select">Qaysi kinoga tushasiz?</label>
+            <select id="movie-select" name="movie" required>
+              <option value="">Filmni tanlang...</option>
+              <option value="Quyosh Ufqida (Premiera • 19:30)">Quyosh Ufqida — Premiera (19:30)</option>
+              <option value="Tungi Poyezd (Triller • 14:00)">Tungi Poyezd — Kunduzgi seans (14:00)</option>
+              <option value="Yulduzlar Sadosi (Fantastika • 22:15)">Yulduzlar Sadosi — Tungi seans (22:15)</option>
+              <option value="Oq Qanot (Hujjatli film • 17:00)">Oq Qanot — Hujjatli film (17:00)</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="full-name">Ism va familiya</label>
+            <input
+              type="text"
+              id="full-name"
+              name="fullName"
+              placeholder="Masalan: Jasur Karimov"
+              autocomplete="name"
+              required
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="phone-number">Telefon raqam</label>
+            <input
+              type="tel"
+              id="phone-number"
+              name="phone"
+              placeholder="+998 90 123 45 67"
+              autocomplete="tel"
+              required
+            />
+          </div>
+
+          <button type="submit" class="btn-primary booking-submit">
+            <span>Kinoga yozilish</span>
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path
+                d="M5 12H19M19 12L13 6M19 12L13 18"
+                stroke="currentColor"
+                stroke-width="2.2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+          </button>
+
+          <div id="booking-feedback" class="booking-feedback" role="status" aria-live="polite" hidden></div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© 2026 SOLAR KINO STUDIYA. Barcha huquqlar himoyalangan.</p>
+      <a href="#bosh-sahifa" class="back-top">Yuqoriga ↑</a>
+    </div>
+  </footer>
+
+  <canvas id="fireworks-canvas" class="fireworks-canvas" aria-hidden="true"></canvas>
+
+  <script src="script.js"></script>
+</body>
+</html>
